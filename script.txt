@@ -1,0 +1,14 @@
+# Example only. Replace this whole file for every film. CLAUDE.md explains the format.
+@day 12
+@scene {"bg":"street","time":"storm","weather":["rain","wind"],"flood":0.12,"floodTo":0.2,"puppets":[{"x":1050,"mood":"worried","mood2":"shocked","pose":"brace","wear":["coat"],"sweat":true}]}
+Day 12. || Day twelve.
+The rain has not stopped once.
+@scene {"bg":"room","time":"night","weather":["rain","lightning"],"puppets":[{"x":760,"pose":"hold","hold":"candle","mood":"tired","wear":["scarf"]}],"props":[{"name":"table","x":1420},{"name":"jar","x":1420,"y":840,"level":0.3,"levelTo":0.8}],"focus":[1420,900],"zoom":[1,1.15]}
+You measure it in a jam jar, / because the gauge washed away.
+
+@day 1 | The Forecast
+@scene {"bg":"street","puppets":[{"who":"A","x":700,"to":900,"mood":"happy"},{"who":"B","x":1450,"mood":"smug","pose":"wave","face":-1}],"props":[{"name":"car","x":360,"y":930}]}
+Day 1. || Day one.
+The forecast says 2 hours of light rain. || The forecast says two hours of light rain.
+@scene {"bg":"hills","snow":0.1,"snowTo":0.5,"weather":["snow"],"puppets":[{"x":820,"pose":"dig","hold":"spade","mood":"determined","wear":["hat","backpack"]},{"who":"B","x":1330,"pose":"sit","mood":"sad","wear":["blanket"]}],"props":[{"name":"fire","x":1090}]}
+You put the kettle on, and wait.

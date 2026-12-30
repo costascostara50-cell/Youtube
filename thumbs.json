@@ -1,0 +1,27 @@
+[
+  {
+    "text": "365 DAYS",
+    "yellow": "DAYS",
+    "side": "right",
+    "scene": {
+      "bg": "street",
+      "time": "storm",
+      "weather": ["rain", "lightning"],
+      "flood": 0.3,
+      "damage": true,
+      "zoom": [1, 1],
+      "puppets": [
+        {
+          "x": 500,
+          "y": 1640,
+          "s": 2.7,
+          "mood": "shocked",
+          "pose": "brace",
+          "face": 0.8,
+          "sweat": true,
+          "wear": ["coat"]
+        }
+      ]
+    }
+  }
+]
